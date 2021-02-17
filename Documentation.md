@@ -24,4 +24,6 @@ This wiki is JUST for this branch, if you need the wiki for another branch selec
 
   * Methods :
 
-    add_workspace(workspace: Workspace) : Use this method when you added all your files in it, after when you will use the build method to build your datapack but if you don't use this method
+    * add_workspace(workspace: Workspace) : Use this method when you added all your files in it, after when you will use the build method to build your datapack but if you don't use this method
+
+    * build(path: str, functions: list, force=False) : this method allow you to build your datapack
