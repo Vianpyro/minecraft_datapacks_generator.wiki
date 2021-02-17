@@ -9,12 +9,17 @@ The purpose of [**WMCPY**](https://github.com/Vianpyro/minecraft_datapacks_gener
 ## How does it work?
 Once installed and imported into a Python script, [**WMCPY**](https://github.com/Vianpyro/minecraft_datapacks_generator) will add several features such as Raycast, Random and tellraw functions, which can sometimes be annoying to write. allowing the user to see the whole architecture of his datapack, while remaining readable. A useful feature coming from programming in another language than mcfunction is that one can simply change one variable to modify various commands at once.
 
-## How to use?
+## Installation
 * First of all make sure you have [Python](https://www.python.org/downloads/) **3.9.0** or above installed on your computer.
+* Download and run the [installation wizard](https://github.com/Vianpyro/minecraft_datapacks_generator/releases/download/beta-1.2/installation_wizard.py).
+
+### If this doesn't work, try to do it manually:
 * Download this repository in the "`Lib`" folder of the last installed version of Python:
 > Linux & MacOS: `/usr/lib/python3.9`.
 
 > Windows: `C:/Users/USERNAME/AppData/Local/Programs/Python/Python39/Lib`.
+
+## How to use?
 * Create a new empty [Python](https://www.python.org/downloads/) file.
 * Import the library in your new [Python](https://www.python.org/downloads/) file like this:
 ```python
