@@ -15,7 +15,7 @@ Once installed and imported into a Python script, [**WMCPY**](https://github.com
 
 ### If this doesn't work, try to do it manually:
 * Download this repository in the "`Lib`" folder of the last installed version of Python:
-> Linux & MacOS: `/usr/lib/python3.9`.
+> Linux & MacOS: `/usr/lib/python3.9`. (You can use the following command to open this folder: `xdg-open /usr/lib/python3.9`)
 
 > Windows: `C:/Users/USERNAME/AppData/Local/Programs/Python/Python39/Lib`.
 
